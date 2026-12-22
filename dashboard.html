@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIMS - Smart Inventory Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<noscript>SIMS needs JavaScript. Please enable it in your browser.</noscript>
+
+<header class="top">
+  <div class="title">SIMS<small>Smart Inventory Management System</small></div>
+  <div class="who"><span id="whoLabel"></span><button class="btn ghost sm" data-action="logout">Log out</button></div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-view="dashboard">Dashboard</button>
+  <button data-view="products">Products</button>
+  <button data-view="stock">Stock</button>
+  <button data-view="suppliers">Suppliers</button>
+  <button data-view="reports">Reports</button>
+</nav>
+<main id="view"></main>
+
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="auth.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
